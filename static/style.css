@@ -1,0 +1,4 @@
+body { font-family: Arial; margin: 0; padding: 20px; }
+header { display: flex; justify-content: space-between; background: #333; color: white; padding: 10px; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.product { border: 1px solid #ccc; padding: 10px; text-align: center; }
